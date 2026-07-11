@@ -5,13 +5,15 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("hello everyone");
+        GreetWhite();
+        GreetBlack();
     }
 
-    static void greetWhite()
+    static void GreetWhite()
         {
             Console.WriteLine("hello white");
         }
-    static void greetBlack()
+    static void GreetBlack()
         {
             Console.WriteLine("hello black");
         }
